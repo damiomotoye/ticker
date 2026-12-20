@@ -1,6 +1,7 @@
 const headlines = [
     "Welcome to our Sunday service!",
     "Join us every Sunday at 1 PM.",
+    "Test text"'
     "Follow us on Instagram @lighthousechurch_yyc",
     "Thank you for worshipping with us!"
 ];
@@ -42,5 +43,5 @@ function changeHeadline() {
     }, 400);
 }
 
-// Change headline every 8 seconds
-setInterval(changeHeadline, 8000);
+// Change headline every 5 seconds
+setInterval(changeHeadline, 5000);

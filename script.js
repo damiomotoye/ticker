@@ -1,9 +1,10 @@
 const headlines = [
     "Welcome to our Sunday service!",
     "Join us every Sunday at 1 PM.",
-    "Test text"'
+    "Test text",
     "Follow us on Instagram @lighthousechurch_yyc",
-    "Thank you for worshipping with us!"
+    "Thank you for worshipping with us!",
+    "Topic"
 ];
 
 const headline = document.getElementById("headline");

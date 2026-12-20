@@ -1,10 +1,11 @@
 const headlines = [
     "Welcome to our Sunday service!",
     "Join us every Sunday at 1 PM.",
-    "Test text",
+    "Join a serve team",
+    "Give @ lighthousechurch@houseofdavid.org",
     "Follow us on Instagram @lighthousechurch_yyc",
-    "Thank you for worshipping with us!",
-    "Topic"
+    "Topic for the month: The History of Jesus",
+    "Thank you for worshipping with us!"    
 ];
 
 const headline = document.getElementById("headline");

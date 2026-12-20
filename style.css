@@ -1,0 +1,59 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: transparent;
+}
+
+.news-ticker {
+    display: flex;
+    align-items: stretch;
+    width: 100%;
+    min-height: 65px;
+    background: black;
+    overflow: hidden;
+}
+
+.ticker-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: gold;
+    color: black;
+    padding: 0 25px;
+    font-size: 20px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.ticker-container {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding: 10px 25px;
+    perspective: 600px;
+    overflow: hidden;
+}
+
+#headline {
+    font-size: 24px;
+    font-weight: 600;
+    color: white;
+    transform-origin: center;
+    transition: transform 0.4s ease,
+                opacity 0.4s ease;
+}
+
+.flip-out {
+    transform: rotateX(-90deg);
+    opacity: 0;
+}
+
+.flip-in {
+    transform: rotateX(90deg);
+    opacity: 0;
+}
